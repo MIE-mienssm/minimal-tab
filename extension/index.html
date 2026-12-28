@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>新建标签页</title>
+<link rel="icon" href="assets/32.png">
+<link rel="preload" as="font" type="font/ttf" href="assets/Inter.ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div id="scene" aria-hidden="true"><div id="photo"><div id="fill"></div><div id="image"></div></div><div id="shade"></div><canvas id="fx" hidden></canvas></div>
+<div id="veil"></div>
+<main id="main">
+  <div id="hero"><time id="time">00:00</time><div id="word" hidden></div><img id="mark" hidden alt="自定义标识"></div>
+  <form id="search" role="search" autocomplete="off">
+    <button type="button" id="engine" aria-haspopup="menu" title="切换搜索引擎"></button>
+    <input id="query" aria-label="搜索或输入网址" placeholder="搜索或输入网址" spellcheck="false" autocomplete="off" maxlength="8192">
+    <button id="submit" type="submit" aria-label="搜索"></button>
+  </form>
+  <nav id="links" aria-label="快捷方式" inert></nav>
+</main>
+<aside id="settings" aria-label="自定义" inert>
+  <header><button id="back" aria-label="返回"></button><h1>自定义</h1><button id="undo" title="撤销本次设置修改" aria-label="撤销本次设置修改"></button><button id="close" aria-label="关闭"></button></header>
+  <div id="panel"></div>
+</aside>
+<div id="menu" role="menu" hidden></div>
+<dialog id="editor">
+ <form id="editForm" autocomplete="off">
+ <h2>添加快捷方式</h2>
+ <label>网站地址<input id="url" type="text" placeholder="例如 github.com" required maxlength="4096" spellcheck="false"></label>
+ <label>名称<input id="name" placeholder="默认使用域名" maxlength="64"></label>
+ <div class="iconline"><span id="preview"></span><button type="button" id="chooseIcon">上传图标</button><button type="button" id="autoIcon">使用网站图标</button></div>
+ <p class="error" id="editError" role="alert"></p>
+ <footer><button id="cancel" type="button">取消</button><button id="more" type="button">保存并继续</button><button id="save" class="primary">保存并关闭</button></footer>
+ </form>
+</dialog>
+<dialog id="question"><h2></h2><p></p><footer><button id="no">取消</button><button id="yes" class="primary">确认</button></footer></dialog>
+<input type="file" id="files" multiple accept="image/png,image/jpeg,image/webp,image/avif,image/gif" hidden>
+<input type="file" id="iconfile" accept="image/png,image/jpeg,image/webp,image/x-icon,image/vnd.microsoft.icon" hidden>
+<input type="file" id="markfile" accept="image/png" hidden>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>

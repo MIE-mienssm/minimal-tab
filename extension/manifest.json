@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "极简 · Minimal Tab",
+  "version": "0.1.1",
+  "description": "只在需要时展开常用网站。自定义本地壁纸、时间和搜索框。",
+  "icons": {"16":"assets/16.png","32":"assets/32.png","48":"assets/48.png","128":"assets/128.png"},
+  "permissions": ["favicon"],
+  "background": {"service_worker":"startup.js","type":"module"},
+  "chrome_url_overrides": {"newtab":"index.html"},
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; frame-src 'none'; form-action 'none'"
+  }
+}

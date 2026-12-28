@@ -1,0 +1,12 @@
+{
+  "name": "minimal-tab",
+  "private": true,
+  "type": "module",
+  "version": "0.1.1",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "preview": "node tools/preview.mjs"
+  },
+  "license": "MIT",
+  "description": "极简 · Minimal Tab，轻量的本地化 Edge 新标签页扩展。"
+}
